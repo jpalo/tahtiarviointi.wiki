@@ -1,3 +1,3 @@
-[Asennusohjeet]
+[[Asennusohjeet]]
 
 [Käyttöohjeet]
